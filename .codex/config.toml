@@ -1,0 +1,4 @@
+[mcp_servers.comfyui]
+command = "node"
+args = ["codex/remote.mjs"]
+tool_timeout_sec = 300
